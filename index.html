@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillBridge User Journey</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            background: #f9fafb;
+            padding: 2rem;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .header {
+            margin-bottom: 2rem;
+        }
+
+        .header h1 {
+            font-size: 2rem;
+            color: #1A1A1A;
+            margin-bottom: 0.5rem;
+        }
+
+        .header p {
+            color: #6b7280;
+            font-size: 1rem;
+        }
+
+        .banner {
+            background: linear-gradient(135deg, #D4AF37 0%, #B8941F 100%);
+            color: #1A1A1A;
+            padding: 2rem;
+            border-radius: 0.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .banner h2 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .banner p {
+            color: #1A1A1A;
+            opacity: 0.8;
+        }
+
+        .journey-stage {
+            background: white;
+            border: 1px solid #e5e7eb;
+            border-radius: 0.5rem;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            transition: box-shadow 0.3s;
+        }
+
+        .journey-stage:hover {
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .stage-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .stage-number {
+            background: #D4AF37;
+            color: #1A1A1A;
+            width: 2rem;
+            height: 2rem;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .stage-title {
+            font-size: 1.25rem;
+            font-weight: bold;
+            color: #1A1A1A;
+        }
+
+        .stage-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .stage-content {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .content-section h4 {
+            font-weight: 600;
+            color: #374151;
+            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+        }
+
+        .content-section ul {
+            list-style: disc;
+            padding-left: 1.25rem;
+        }
+
+        .content-section li {
+            font-size: 0.875rem;
+            color: #6b7280;
+            margin-bottom: 0.25rem;
+        }
+
+        .emotions-box, .questions-box {
+            padding: 0.75rem;
+            border-radius: 0.375rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .emotions-box {
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+        }
+
+        .questions-box {
+            background: #eff6ff;
+            border: 1px solid #dbeafe;
+        }
+
+        .emotions-box h4, .questions-box h4 {
+            font-weight: 600;
+            color: #374151;
+            margin-bottom: 0.5rem;
+            font-size: 0.875rem;
+        }
+
+        .emotions-box p {
+            font-size: 0.875rem;
+            color: #6b7280;
+        }
+
+        .questions-box ul {
+            list-style: disc;
+            padding-left: 1.25rem;
+        }
+
+        .questions-box li {
+            font-size: 0.875rem;
+            color: #6b7280;
+            font-style: italic;
+            margin-bottom: 0.25rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>SkillBridge User Journey</h1>
+            <p>End-to-end journey from awareness to loyal user</p>
+        </div>
+
+        <div class="banner">
+            <h2>End-to-End User Journey</h2>
+            <p>From awareness to loyal user - the complete SkillBridge experience</p>
+        </div>
+
+        <!-- Stage 1: Awareness -->
+        <div class="journey-stage">
+            <div class="stage-header">
+                <div class="stage-number">1</div>
+                <h3 class="stage-title">Awareness</h3>
+            </div>
+
+            <div class="stage-content">
+                <div class="content-section">
+                    <h4>Touchpoints</h4>
+                    <ul>
+                        <li>Social media ads</li>
+                        <li>Word of mouth</li>
+                        <li>Google search</li>
+                        <li>WhatsApp shares</li>
+                    </ul>
+                </div>
+
+                <div class="content-section">
+                    <h4>User Actions</h4>
+                    <ul>
+                        <li>Sees problem (need quick skill)</li>
+                        <li>Hears about SkillBridge</li>
+                        <li>Clicks ad/link</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="emotions-box">
+                <h4>Emotional Journey</h4>
+                <p>Frustrated with long courses, becomes curious about micro-learning</p>
+            </div>
+
+            <div class="questions-box">
+                <h4>Key Questions</h4>
+                <ul>
+                    <li>Is this different from Udemy?</li>
+                    <li>Can I really learn in 15 minutes?</li>
+                    <li>Is it for Africans?</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Stage 2: Signup -->
+        <div class="journey-stage">
+            <div class="stage-header">
+                <div class="stage-number">2</div>
+                <h3 class="stage-title">Signup</h3>
+            </div>
+
+            <div class="stage-content">
+                <div class="content-section">
+                    <h4>Touchpoints</h4>
+                    <ul>
+                        <li>Landing page</li>
+                        <li>Signup form</li>
+                        <li>Email verification</li>
+                    </ul>
+                </div>
+
+                <div class="content-section">
+                    <h4>User Actions</h4>
+                    <ul>
+                        <li>Reads value prop</li>
+                        <li>Creates account</li>
+                        <li>Verifies email</li>
+                        <li>Completes brief onboarding</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="emotions-box">
+                <h4>Emotional Journey</h4>
+                <p>Hopeful and excited to start</p>
+            </div>
+
+            <div class="questions-box">
+                <h4>Key Questions</h4>
+                <ul>
+                    <li>How much does it cost?</li>
+                    <li>What skills are available?</li>
+                    <li>How do I get started?</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Stage 3: Discover -->
+        <div class="journey-stage">
+            <div class="stage-header">
+                <div class="stage-number">3</div>
+                <h3 class="stage-title">Discover</h3>
+            </div>
+
+            <div class="stage-content">
+                <div class="content-section">
+                    <h4>Touchpoints</h4>
+                    <ul>
+                        <li>Course catalog</li>
+                        <li>Search</li>
+                        <li>Category filters</li>
+                        <li>Featured section</li>
+                    </ul>
+                </div>
+
+                <div class="content-section">
+                    <h4>User Actions</h4>
+                    <ul>
+                        <li>Browses courses</li>
+                        <li>Reads descriptions</li>
+                        <li>Checks duration/price</li>
+                        <li>Selects first course</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="emotions-box">
+                <h4>Emotional Journey</h4>
+                <p>Exploring options, becoming focused on goal</p>
+            </div>
+
+            <div class="questions-box">
+                <h4>Key Questions</h4>
+                <ul>
+                    <li>Which skill helps me most?</li>
+                    <li>Is this practical?</li>
+                    <li>Can I afford this?</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Stage 4: Learn -->
+        <div class="journey-stage">
+            <div class="stage-header">
+                <div class="stage-number">4</div>
+                <h3 class="stage-title">Learn</h3>
+            </div>
+
+            <div class="stage-content">
+                <div class="content-section">
+                    <h4>Touchpoints</h4>
+                    <ul>
+                        <li>Video player</li>
+                        <li>Course content</li>
+                        <li>Adaptive streaming</li>
+                    </ul>
+                </div>
+
+                <div class="content-section">
+                    <h4>User Actions</h4>
+                    <ul>
+                        <li>Watches 10-15 min lesson</li>
+                        <li>Takes notes</li>
+                        <li>Pauses/rewinds</li>
+                        <li>Completes course</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="emotions-box">
+                <h4>Emotional Journey</h4>
+                <p>Engaged and learning</p>
+            </div>
+
+            <div class="questions-box">
+                <h4>Key Questions</h4>
+                <ul>
+                    <li>Can I apply this immediately?</li>
+                    <li>Is this relevant to my context?</li>
+                    <li>What if I lose connection?</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Stage 5: Complete -->
+        <div class="journey-stage">
+            <div class="stage-header">
+                <div class="stage-number">5</div>
+                <h3 class="stage-title">Complete</h3>
+            </div>
+
+            <div class="stage-content">
+                <div class="content-section">
+                    <h4>Touchpoints</h4>
+                    <ul>
+                        <li>Completion screen</li>
+                        <li>Rating prompt</li>
+                        <li>Share button</li>
+                        <li>Next course suggestions</li>
+                    </ul>
+                </div>
+
+                <div class="content-section">
+                    <h4>User Actions</h4>
+                    <ul>
+                        <li>Sees completion message</li>
+                        <li>Rates course</li>
+                        <li>Shares on WhatsApp</li>
+                        <li>Browses next skill</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="emotions-box">
+                <h4>Emotional Journey</h4>
+                <p>Accomplished and motivated</p>
+            </div>
+
+            <div class="questions-box">
+                <h4>Key Questions</h4>
+                <ul>
+                    <li>What should I learn next?</li>
+                    <li>Can I prove I learned this?</li>
+                    <li>Who else needs this?</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Stage 6: Return -->
+        <div class="journey-stage">
+            <div class="stage-header">
+                <div class="stage-number">6</div>
+                <h3 class="stage-title">Return</h3>
+            </div>
+
+            <div class="stage-content">
+                <div class="content-section">
+                    <h4>Touchpoints</h4>
+                    <ul>
+                        <li>Email reminders</li>
+                        <li>New course notifications</li>
+                        <li>Progress dashboard</li>
+                        <li>Creator updates</li>
+                    </ul>
+                </div>
+
+                <div class="content-section">
+                    <h4>User Actions</h4>
+                    <ul>
+                        <li>Receives notification</li>
+                        <li>Logs back in</li>
+                        <li>Continues learning</li>
+                        <li>Refers friends</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="emotions-box">
+                <h4>Emotional Journey</h4>
+                <p>Committed and growing</p>
+            </div>
+
+            <div class="questions-box">
+                <h4>Key Questions</h4>
+                <ul>
+                    <li>What's new?</li>
+                    <li>How far have I come?</li>
+                    <li>Can I earn from teaching?</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
